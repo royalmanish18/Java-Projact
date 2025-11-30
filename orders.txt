@@ -1,0 +1,23 @@
+OrderID: ORD1764238726313
+User: Manish Ram
+Phone: 8877
+Email: mk@gmail.com
+Items:
+  - Burger x 2 = Rs.200
+Subtotal: Rs.200
+Discount: Rs.0.0
+GST: Rs.10.0
+TOTAL: Rs.210.0
+============================
+OrderID: ORD1764240848201
+User: Manish Ram
+Phone: 8877
+Email: mk@gmail.com
+Order: ORD1764240848201|Coke:5,|Total:262.5|Status:Pending
+============================
+OrderID: ORD1764241376297
+User: Manish Ram
+Phone: 8877
+Email: mk@gmail.com
+Order: ORD1764241376297|Burger:25,|Total:2362.5|Status:Pending
+============================
